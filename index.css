@@ -27,33 +27,28 @@ button {
   align-items: flex-start;
   flex-wrap: nowrap;
   position: relative;
-  width: 100%;
+  width: 1440px;
   margin: 0 auto;
   background: #fbecdc;
   overflow: hidden;
 }
-
 .nav-bar {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  align-self: stretch;
   flex-wrap: nowrap;
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  width: 100%;
+  flex-shrink: 0;
+  position: relative;
   min-width: 0;
   height: 72px;
   padding: 0 64px 0 64px;
-  background: rgba(255, 255, 255, 0.6);
-  border-bottom: 1px solid #ddb8b3;
+  background: rgba(0, 0, 0, 0.05);
+  border-top: 1px solid #ddb8b3;
   overflow: hidden;
   backdrop-filter: blur(50px);
-  z-index: 1000;
 }
-
 .container {
   display: flex;
   align-items: center;
@@ -61,11 +56,10 @@ button {
   align-self: stretch;
   flex-wrap: nowrap;
   flex-shrink: 0;
-  gap: 0px;
+  gap: 32px;
   position: relative;
   z-index: 1;
 }
-
 .content {
   display: flex;
   align-items: flex-start;
@@ -76,17 +70,16 @@ button {
   position: relative;
   z-index: 2;
 }
-
 .logo-marvi {
   flex-shrink: 0;
   position: relative;
   width: 120px;
   height: 40px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/dmh4hYhVDV.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/dmh4hYhVDV.png)
+    no-repeat center;
   background-size: cover;
   z-index: 3;
 }
-
 .column {
   display: flex;
   align-items: center;
@@ -99,7 +92,6 @@ button {
   z-index: 4;
   overflow: hidden;
 }
-
 .frame {
   display: flex;
   flex-direction: column;
@@ -115,7 +107,6 @@ button {
   padding: 0 16px 0 16px;
   z-index: 5;
 }
-
 .link-one {
   display: flex;
   align-items: center;
@@ -135,7 +126,6 @@ button {
   white-space: nowrap;
   z-index: 6;
 }
-
 .frame-1 {
   display: flex;
   align-items: center;
@@ -150,7 +140,6 @@ button {
   padding: 0 16px 0 16px;
   z-index: 7;
 }
-
 .link-three {
   display: flex;
   align-items: center;
@@ -170,7 +159,6 @@ button {
   white-space: nowrap;
   z-index: 8;
 }
-
 .frame-2 {
   display: flex;
   align-items: center;
@@ -185,7 +173,6 @@ button {
   padding: 0 16px 0 16px;
   z-index: 9;
 }
-
 .link-two {
   display: flex;
   align-items: center;
@@ -205,7 +192,6 @@ button {
   white-space: nowrap;
   z-index: 10;
 }
-
 .frame-3 {
   display: flex;
   align-items: center;
@@ -220,7 +206,6 @@ button {
   padding: 0 16px 0 16px;
   z-index: 11;
 }
-
 .link-two-4 {
   display: flex;
   align-items: center;
@@ -240,7 +225,6 @@ button {
   white-space: nowrap;
   z-index: 12;
 }
-
 .actions {
   display: flex;
   flex-direction: column;
@@ -253,7 +237,6 @@ button {
   position: relative;
   z-index: 13;
 }
-
 .button {
   display: flex;
   align-items: center;
@@ -268,7 +251,6 @@ button {
   z-index: 14;
   border-radius: 5px;
 }
-
 .button-contact {
   flex-shrink: 0;
   flex-basis: auto;
@@ -283,7 +265,6 @@ button {
   white-space: nowrap;
   z-index: 15;
 }
-
 .principal {
   display: flex;
   flex-direction: column;
@@ -293,10 +274,8 @@ button {
   flex-shrink: 0;
   position: relative;
   min-width: 0;
-  padding-top: 72px;
   z-index: 16;
 }
-
 .header {
   display: flex;
   flex-direction: column;
@@ -308,18 +287,17 @@ button {
   padding: 32px 32px 0 32px;
   z-index: 17;
 }
-
 .placeholder-image {
   align-self: stretch;
   flex-shrink: 0;
   position: relative;
   height: 400px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/msAwuLU7os.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/msAwuLU7os.png)
+    no-repeat center;
   background-size: cover;
   z-index: 18;
   border-radius: 10px;
 }
-
 .content-5 {
   display: flex;
   align-items: flex-start;
@@ -332,7 +310,6 @@ button {
   z-index: 19;
   overflow: hidden;
 }
-
 .column-6 {
   display: flex;
   flex-direction: column;
@@ -343,7 +320,6 @@ button {
   width: 594px;
   z-index: 20;
 }
-
 .hero-headline {
   display: flex;
   align-items: flex-start;
@@ -361,7 +337,6 @@ button {
   text-transform: uppercase;
   z-index: 21;
 }
-
 .column-7 {
   display: flex;
   flex-direction: column;
@@ -374,7 +349,6 @@ button {
   position: relative;
   z-index: 22;
 }
-
 .lorem-ipsum {
   display: flex;
   align-items: flex-start;
@@ -392,7 +366,6 @@ button {
   text-align: left;
   z-index: 23;
 }
-
 .actions-8 {
   display: flex;
   align-items: flex-start;
@@ -403,7 +376,6 @@ button {
   width: 143px;
   z-index: 24;
 }
-
 .button-9 {
   display: flex;
   align-items: center;
@@ -419,7 +391,6 @@ button {
   border-radius: 5px;
   box-sizing: content-box;
 }
-
 .button-learn-more {
   flex-shrink: 0;
   flex-basis: auto;
@@ -434,7 +405,6 @@ button {
   white-space: nowrap;
   z-index: 26;
 }
-
 .section {
   display: flex;
   flex-direction: column;
@@ -443,13 +413,12 @@ button {
   flex-shrink: 0;
   gap: 80px;
   position: relative;
-  width: 100%;
+  width: 1440px;
   padding: 120px 64px 140px 64px;
   background: #ffe0c0;
   z-index: 27;
   overflow: hidden;
 }
-
 .container-a {
   display: flex;
   align-items: center;
@@ -461,7 +430,6 @@ button {
   min-width: 0;
   z-index: 28;
 }
-
 .content-b {
   display: flex;
   flex-direction: column;
@@ -475,7 +443,6 @@ button {
   position: relative;
   z-index: 29;
 }
-
 .content-c {
   display: flex;
   flex-direction: column;
@@ -488,7 +455,6 @@ button {
   position: relative;
   z-index: 30;
 }
-
 .frame-d {
   display: flex;
   align-items: center;
@@ -499,7 +465,6 @@ button {
   position: relative;
   z-index: 31;
 }
-
 .heading {
   flex-grow: 1;
   flex-shrink: 0;
@@ -516,7 +481,6 @@ button {
   white-space: nowrap;
   z-index: 32;
 }
-
 .text {
   display: flex;
   align-items: flex-start;
@@ -535,7 +499,6 @@ button {
   text-align: left;
   z-index: 33;
 }
-
 .list {
   display: flex;
   align-items: flex-start;
@@ -546,7 +509,6 @@ button {
   position: relative;
   z-index: 34;
 }
-
 .list-item {
   display: flex;
   flex-direction: column;
@@ -564,7 +526,6 @@ button {
   z-index: 35;
   border-radius: 15px;
 }
-
 .number {
   flex-shrink: 0;
   flex-basis: auto;
@@ -579,7 +540,6 @@ button {
   white-space: nowrap;
   z-index: 36;
 }
-
 .text-e {
   display: flex;
   align-items: flex-start;
@@ -597,7 +557,6 @@ button {
   text-align: left;
   z-index: 37;
 }
-
 .list-item-f {
   display: flex;
   flex-direction: column;
@@ -615,7 +574,6 @@ button {
   z-index: 38;
   border-radius: 15px;
 }
-
 .number-10 {
   flex-shrink: 0;
   flex-basis: auto;
@@ -630,7 +588,6 @@ button {
   white-space: nowrap;
   z-index: 39;
 }
-
 .text-11 {
   display: flex;
   align-items: flex-start;
@@ -648,7 +605,6 @@ button {
   text-align: left;
   z-index: 40;
 }
-
 .list-item-12 {
   display: flex;
   flex-direction: column;
@@ -666,7 +622,6 @@ button {
   z-index: 41;
   border-radius: 15px;
 }
-
 .number-13 {
   flex-shrink: 0;
   flex-basis: auto;
@@ -681,7 +636,6 @@ button {
   white-space: nowrap;
   z-index: 42;
 }
-
 .text-14 {
   display: flex;
   align-items: flex-start;
@@ -699,7 +653,6 @@ button {
   text-align: left;
   z-index: 43;
 }
-
 .texto {
   display: flex;
   align-items: center;
@@ -714,7 +667,6 @@ button {
   background: #ffe0c0;
   z-index: 44;
 }
-
 .heading-15 {
   display: flex;
   align-items: flex-start;
@@ -732,7 +684,6 @@ button {
   text-transform: uppercase;
   z-index: 45;
 }
-
 .imagenes {
   display: flex;
   flex-direction: column;
@@ -747,7 +698,6 @@ button {
   z-index: 46;
   overflow: hidden;
 }
-
 .frame-16 {
   flex-shrink: 0;
   position: relative;
@@ -755,7 +705,6 @@ button {
   height: 2505px;
   z-index: 47;
 }
-
 .flex-column-b {
   position: absolute;
   width: 679px;
@@ -764,40 +713,39 @@ button {
   left: 0;
   z-index: 52;
 }
-
 .placeholder-image-17 {
   position: relative;
   width: 671px;
   height: 546px;
   margin: 0 0 0 0;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/CHdxVDi10u.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/CHdxVDi10u.png)
+    no-repeat center;
   background-size: cover;
   z-index: 48;
   border-radius: 10px;
 }
-
 .laundry {
   position: relative;
   width: 197.904px;
   height: 197.904px;
   margin: 362px 0 0 47px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/2Br8cf449J.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/2Br8cf449J.png)
+    no-repeat center;
   background-size: cover;
   z-index: 50;
   overflow: hidden;
 }
-
 .image {
   position: relative;
   width: 679px;
   height: 453px;
   margin: 946.096px 0 0 0;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/gtgz8zkkWq.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/gtgz8zkkWq.png)
+    no-repeat center;
   background-size: cover;
   z-index: 52;
   border-radius: 10px;
 }
-
 .flex-column-ddc {
   position: absolute;
   width: 636px;
@@ -806,40 +754,39 @@ button {
   left: 676px;
   z-index: 53;
 }
-
 .laundry-detergent {
   position: relative;
   width: 218.564px;
   height: 218.564px;
   margin: 0 0 0 378px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/QEdrozxDrf.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/QEdrozxDrf.png)
+    no-repeat center;
   background-size: cover;
   z-index: 49;
   overflow: hidden;
 }
-
 .image-18 {
   position: relative;
   width: 636px;
   height: 424px;
   margin: 381.436px 0 0 0;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/310zDyouJU.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/310zDyouJU.png)
+    no-repeat center;
   background-size: cover;
   z-index: 51;
   border-radius: 10px;
 }
-
 .laundry-machine {
   position: relative;
   width: 185.353px;
   height: 185.353px;
   margin: 462.324px 0 0 310.324px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/nUd2MyAozc.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/nUd2MyAozc.png)
+    no-repeat center;
   background-size: cover;
   z-index: 53;
   overflow: hidden;
 }
-
 .valores {
   display: flex;
   flex-direction: column;
@@ -848,12 +795,11 @@ button {
   flex-shrink: 0;
   gap: 80px;
   position: relative;
-  width: 100%;
+  width: 1440px;
   padding: 120px 64px 160px 64px;
   background: #fcd8da;
   z-index: 54;
 }
-
 .container-19 {
   display: flex;
   align-items: center;
@@ -865,7 +811,6 @@ button {
   min-width: 0;
   z-index: 55;
 }
-
 .content-1a {
   display: flex;
   flex-direction: column;
@@ -879,7 +824,6 @@ button {
   position: relative;
   z-index: 56;
 }
-
 .content-1b {
   display: flex;
   flex-direction: column;
@@ -892,7 +836,6 @@ button {
   position: relative;
   z-index: 57;
 }
-
 .heading-1c {
   display: flex;
   align-items: flex-start;
@@ -912,7 +855,6 @@ button {
   white-space: nowrap;
   z-index: 58;
 }
-
 .list-1d {
   display: flex;
   flex-direction: column;
@@ -925,7 +867,6 @@ button {
   z-index: 59;
   overflow: auto hidden;
 }
-
 .frame-1e {
   display: flex;
   align-items: flex-start;
@@ -936,7 +877,6 @@ button {
   position: relative;
   z-index: 60;
 }
-
 .list-item-1f {
   display: flex;
   flex-direction: column;
@@ -952,18 +892,17 @@ button {
   z-index: 61;
   border-radius: 15px;
 }
-
 .quality {
   flex-shrink: 0;
   position: relative;
   width: 80px;
   height: 80px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/4FBmFSm40w.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/4FBmFSm40w.png)
+    no-repeat center;
   background-size: cover;
   z-index: 62;
   overflow: hidden;
 }
-
 .frame-20 {
   display: flex;
   flex-direction: column;
@@ -977,7 +916,6 @@ button {
   height: 200px;
   z-index: 63;
 }
-
 .span-number {
   align-self: stretch;
   flex-shrink: 0;
@@ -994,7 +932,6 @@ button {
   white-space: nowrap;
   z-index: 64;
 }
-
 .span-text {
   display: flex;
   align-items: flex-start;
@@ -1012,7 +949,6 @@ button {
   text-align: center;
   z-index: 65;
 }
-
 .list-item-21 {
   display: flex;
   flex-direction: column;
@@ -1028,18 +964,17 @@ button {
   z-index: 66;
   border-radius: 15px;
 }
-
 .trust {
   flex-shrink: 0;
   position: relative;
   width: 100px;
   height: 100px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/gcnBqYRMsm.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/gcnBqYRMsm.png)
+    no-repeat center;
   background-size: cover;
   z-index: 67;
   overflow: hidden;
 }
-
 .frame-22 {
   display: flex;
   flex-direction: column;
@@ -1053,7 +988,6 @@ button {
   height: 200px;
   z-index: 68;
 }
-
 .span-number-23 {
   align-self: stretch;
   flex-shrink: 0;
@@ -1070,7 +1004,6 @@ button {
   white-space: nowrap;
   z-index: 69;
 }
-
 .span-text-24 {
   display: flex;
   align-items: flex-start;
@@ -1088,7 +1021,6 @@ button {
   text-align: center;
   z-index: 70;
 }
-
 .list-item-25 {
   display: flex;
   flex-direction: column;
@@ -1104,18 +1036,17 @@ button {
   z-index: 71;
   border-radius: 15px;
 }
-
 .sustainability {
   flex-shrink: 0;
   position: relative;
   width: 90px;
   height: 90px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/tuiB8V65Uc.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/tuiB8V65Uc.png)
+    no-repeat center;
   background-size: cover;
   z-index: 72;
   overflow: hidden;
 }
-
 .frame-26 {
   display: flex;
   flex-direction: column;
@@ -1129,7 +1060,6 @@ button {
   height: 200px;
   z-index: 73;
 }
-
 .span-number-27 {
   align-self: stretch;
   flex-shrink: 0;
@@ -1146,7 +1076,6 @@ button {
   white-space: nowrap;
   z-index: 74;
 }
-
 .span-text-28 {
   display: flex;
   align-items: flex-start;
@@ -1164,7 +1093,6 @@ button {
   text-align: center;
   z-index: 75;
 }
-
 .list-item-29 {
   display: flex;
   flex-direction: column;
@@ -1180,18 +1108,17 @@ button {
   z-index: 76;
   border-radius: 15px;
 }
-
 .shopping {
   flex-shrink: 0;
   position: relative;
   width: 90px;
   height: 90px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/1NOCmXsMqi.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/1NOCmXsMqi.png)
+    no-repeat center;
   background-size: cover;
   z-index: 77;
   overflow: hidden;
 }
-
 .frame-2a {
   display: flex;
   flex-direction: column;
@@ -1205,7 +1132,6 @@ button {
   height: 200px;
   z-index: 78;
 }
-
 .span-number-2b {
   align-self: stretch;
   flex-shrink: 0;
@@ -1222,7 +1148,6 @@ button {
   white-space: nowrap;
   z-index: 79;
 }
-
 .span-text-2c {
   display: flex;
   align-items: flex-start;
@@ -1240,7 +1165,6 @@ button {
   text-align: center;
   z-index: 80;
 }
-
 .services {
   display: flex;
   flex-direction: column;
@@ -1254,7 +1178,6 @@ button {
   background: #e4e7ec;
   z-index: 81;
 }
-
 .container-2d {
   display: flex;
   flex-direction: column;
@@ -1268,7 +1191,6 @@ button {
   min-width: 0;
   z-index: 82;
 }
-
 .content-2e {
   display: flex;
   flex-direction: column;
@@ -1281,7 +1203,6 @@ button {
   position: relative;
   z-index: 83;
 }
-
 .frame-2f {
   display: flex;
   flex-direction: column;
@@ -1293,7 +1214,6 @@ button {
   position: relative;
   z-index: 84;
 }
-
 .heading-30 {
   display: flex;
   align-items: flex-start;
@@ -1313,7 +1233,6 @@ button {
   white-space: nowrap;
   z-index: 85;
 }
-
 .heading-31 {
   display: flex;
   align-items: flex-start;
@@ -1330,7 +1249,6 @@ button {
   text-align: center;
   z-index: 86;
 }
-
 .list-32 {
   display: flex;
   align-items: flex-start;
@@ -1342,7 +1260,6 @@ button {
   z-index: 87;
   overflow: auto hidden;
 }
-
 .list-item-33 {
   display: flex;
   flex-direction: column;
@@ -1359,7 +1276,6 @@ button {
   z-index: 88;
   border-radius: 15px;
 }
-
 .span-number-34 {
   display: flex;
   align-items: flex-start;
@@ -1378,18 +1294,17 @@ button {
   white-space: nowrap;
   z-index: 89;
 }
-
 .laundry-35 {
   flex-shrink: 0;
   position: relative;
   width: 80px;
   height: 80px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/vaQeDy0xn7.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/vaQeDy0xn7.png)
+    no-repeat center;
   background-size: cover;
   z-index: 90;
   overflow: hidden;
 }
-
 .list-item-36 {
   display: flex;
   flex-direction: column;
@@ -1406,7 +1321,6 @@ button {
   z-index: 91;
   border-radius: 15px;
 }
-
 .span-number-37 {
   display: flex;
   align-items: flex-start;
@@ -1425,18 +1339,17 @@ button {
   white-space: nowrap;
   z-index: 92;
 }
-
 .laundry-machine-38 {
   flex-shrink: 0;
   position: relative;
   width: 80px;
   height: 80px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/WRYbBfcySx.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/WRYbBfcySx.png)
+    no-repeat center;
   background-size: cover;
   z-index: 93;
   overflow: hidden;
 }
-
 .list-item-39 {
   display: flex;
   flex-direction: column;
@@ -1453,7 +1366,6 @@ button {
   z-index: 94;
   border-radius: 15px;
 }
-
 .span-number-3a {
   display: flex;
   align-items: flex-start;
@@ -1472,18 +1384,17 @@ button {
   white-space: nowrap;
   z-index: 95;
 }
-
 .ironing {
   flex-shrink: 0;
   position: relative;
   width: 80px;
   height: 80px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/GjjKN8kMuC.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/GjjKN8kMuC.png)
+    no-repeat center;
   background-size: cover;
   z-index: 96;
   overflow: hidden;
 }
-
 .letras {
   display: flex;
   flex-direction: column;
@@ -1494,16 +1405,26 @@ button {
   position: relative;
   z-index: 97;
 }
-
-/* .frame-3b and .lavanderia replaced by new .marquee-row system */
 .frame-3b {
-  display: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 10px;
+  position: relative;
+  padding: 40px 0 40px 0;
+  background: #fcd8da;
+  z-index: 98;
 }
-
 .lavanderia {
-  display: none;
+  flex-shrink: 0;
+  position: relative;
+  width: 4868px;
+  height: 145px;
+  z-index: 99;
 }
-
 .linked-agencia-digital {
   display: flex;
   align-items: flex-start;
@@ -1523,7 +1444,6 @@ button {
   letter-spacing: 6px;
   z-index: 100;
 }
-
 .linked-agencia-digital-3c {
   display: flex;
   align-items: flex-start;
@@ -1543,7 +1463,6 @@ button {
   letter-spacing: 6px;
   z-index: 101;
 }
-
 .linked-agencia-digital-3d {
   display: flex;
   align-items: flex-start;
@@ -1563,7 +1482,6 @@ button {
   letter-spacing: 6px;
   z-index: 102;
 }
-
 .linked-agencia-digital-3e {
   display: flex;
   align-items: flex-start;
@@ -1583,7 +1501,6 @@ button {
   letter-spacing: 6px;
   z-index: 103;
 }
-
 .linked-agencia-digital-3f {
   display: flex;
   align-items: flex-start;
@@ -1603,7 +1520,6 @@ button {
   letter-spacing: 6px;
   z-index: 104;
 }
-
 .linked-agencia-digital-40 {
   display: flex;
   align-items: flex-start;
@@ -1623,7 +1539,6 @@ button {
   letter-spacing: 6px;
   z-index: 105;
 }
-
 .linked-agencia-digital-41 {
   display: flex;
   align-items: flex-start;
@@ -1643,7 +1558,6 @@ button {
   letter-spacing: 6px;
   z-index: 106;
 }
-
 .linked-agencia-digital-42 {
   display: flex;
   align-items: flex-start;
@@ -1663,16 +1577,27 @@ button {
   letter-spacing: 6px;
   z-index: 107;
 }
-
-/* .frame-43 and .lavanderia-44 replaced by new .marquee-row system */
 .frame-43 {
-  display: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 10px;
+  position: relative;
+  padding: 40px 0 40px 0;
+  background: #ffe0c0;
+  z-index: 108;
 }
-
 .lavanderia-44 {
-  display: none;
+  flex-shrink: 0;
+  position: relative;
+  width: 4868px;
+  height: 145px;
+  z-index: 109;
+  overflow: hidden;
 }
-
 .linked-agencia-digital-45 {
   display: flex;
   align-items: flex-start;
@@ -1692,7 +1617,6 @@ button {
   letter-spacing: 6px;
   z-index: 110;
 }
-
 .linked-agencia-digital-46 {
   display: flex;
   align-items: flex-start;
@@ -1712,7 +1636,6 @@ button {
   letter-spacing: 6px;
   z-index: 111;
 }
-
 .linked-agencia-digital-47 {
   display: flex;
   align-items: flex-start;
@@ -1732,7 +1655,6 @@ button {
   letter-spacing: 6px;
   z-index: 112;
 }
-
 .linked-agencia-digital-48 {
   display: flex;
   align-items: flex-start;
@@ -1752,7 +1674,6 @@ button {
   letter-spacing: 6px;
   z-index: 113;
 }
-
 .linked-agencia-digital-49 {
   display: flex;
   align-items: flex-start;
@@ -1772,7 +1693,6 @@ button {
   letter-spacing: 6px;
   z-index: 114;
 }
-
 .linked-agencia-digital-4a {
   display: flex;
   align-items: flex-start;
@@ -1792,7 +1712,6 @@ button {
   letter-spacing: 6px;
   z-index: 115;
 }
-
 .linked-agencia-digital-4b {
   display: flex;
   align-items: flex-start;
@@ -1812,7 +1731,6 @@ button {
   letter-spacing: 6px;
   z-index: 116;
 }
-
 .linked-agencia-digital-4c {
   display: flex;
   align-items: flex-start;
@@ -1832,16 +1750,27 @@ button {
   letter-spacing: 6px;
   z-index: 117;
 }
-
-/* .frame-4d and .lavanderia-4e replaced by new .marquee-row system */
 .frame-4d {
-  display: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 10px;
+  position: relative;
+  padding: 40px 0 40px 0;
+  background: #e4e7ec;
+  z-index: 118;
 }
-
 .lavanderia-4e {
-  display: none;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  height: 145px;
+  z-index: 119;
+  overflow: hidden;
 }
-
 .linked-agencia-digital-4f {
   display: flex;
   align-items: flex-start;
@@ -1861,7 +1790,6 @@ button {
   letter-spacing: 6px;
   z-index: 120;
 }
-
 .linked-agencia-digital-50 {
   display: flex;
   align-items: flex-start;
@@ -1881,7 +1809,6 @@ button {
   letter-spacing: 6px;
   z-index: 121;
 }
-
 .linked-agencia-digital-51 {
   display: flex;
   align-items: flex-start;
@@ -1901,7 +1828,6 @@ button {
   letter-spacing: 6px;
   z-index: 122;
 }
-
 .linked-agencia-digital-52 {
   display: flex;
   align-items: flex-start;
@@ -1921,7 +1847,6 @@ button {
   letter-spacing: 6px;
   z-index: 123;
 }
-
 .linked-agencia-digital-53 {
   display: flex;
   align-items: flex-start;
@@ -1941,7 +1866,6 @@ button {
   letter-spacing: 6px;
   z-index: 124;
 }
-
 .linked-agencia-digital-54 {
   display: flex;
   align-items: flex-start;
@@ -1961,7 +1885,6 @@ button {
   letter-spacing: 6px;
   z-index: 125;
 }
-
 .linked-agencia-digital-55 {
   display: flex;
   align-items: flex-start;
@@ -1981,7 +1904,6 @@ button {
   letter-spacing: 6px;
   z-index: 126;
 }
-
 .linked-agencia-digital-56 {
   display: flex;
   align-items: flex-start;
@@ -2001,7 +1923,6 @@ button {
   letter-spacing: 6px;
   z-index: 127;
 }
-
 .footer {
   display: flex;
   flex-direction: column;
@@ -2016,17 +1937,16 @@ button {
   z-index: 128;
   overflow: hidden;
 }
-
 .logo-marvi-57 {
   flex-shrink: 0;
   position: relative;
   width: 180px;
   height: 60px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/NvnGDEkvkz.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/NvnGDEkvkz.png)
+    no-repeat center;
   background-size: cover;
   z-index: 129;
 }
-
 .content-58 {
   display: flex;
   align-items: flex-start;
@@ -2038,7 +1958,6 @@ button {
   min-width: 0;
   z-index: 130;
 }
-
 .column-59 {
   display: flex;
   flex-direction: column;
@@ -2052,7 +1971,6 @@ button {
   z-index: 131;
   overflow: hidden;
 }
-
 .content-5a {
   display: flex;
   flex-direction: column;
@@ -2064,7 +1982,6 @@ button {
   position: relative;
   z-index: 132;
 }
-
 .contacto {
   flex-shrink: 0;
   flex-basis: auto;
@@ -2079,7 +1996,6 @@ button {
   white-space: nowrap;
   z-index: 133;
 }
-
 .content-5b {
   display: flex;
   flex-direction: column;
@@ -2091,7 +2007,6 @@ button {
   width: 196px;
   z-index: 134;
 }
-
 .contact-info {
   flex-shrink: 0;
   flex-basis: auto;
@@ -2106,7 +2021,6 @@ button {
   white-space: nowrap;
   z-index: 135;
 }
-
 .contact-email {
   flex-shrink: 0;
   flex-basis: auto;
@@ -2121,7 +2035,6 @@ button {
   white-space: nowrap;
   z-index: 136;
 }
-
 .social-links {
   display: flex;
   align-items: flex-start;
@@ -2132,29 +2045,28 @@ button {
   width: 60px;
   z-index: 137;
 }
-
 .icon-facebook {
   flex-shrink: 0;
   position: relative;
   width: 24px;
   height: 24px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/Q0VKd89RD8.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/Q0VKd89RD8.png)
+    no-repeat center;
   background-size: cover;
   z-index: 138;
   overflow: hidden;
 }
-
 .icon-instagram {
   flex-shrink: 0;
   position: relative;
   width: 24px;
   height: 24px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/QJpijUZeng.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/QJpijUZeng.png)
+    no-repeat center;
   background-size: cover;
   z-index: 139;
   overflow: hidden;
 }
-
 .content-5c {
   display: flex;
   flex-direction: column;
@@ -2167,7 +2079,6 @@ button {
   width: 993px;
   z-index: 140;
 }
-
 .frame-5d {
   display: flex;
   flex-direction: column;
@@ -2179,7 +2090,6 @@ button {
   width: 273px;
   z-index: 141;
 }
-
 .direccion {
   flex-shrink: 0;
   flex-basis: auto;
@@ -2194,7 +2104,6 @@ button {
   white-space: nowrap;
   z-index: 142;
 }
-
 .address {
   flex-shrink: 0;
   flex-basis: auto;
@@ -2209,7 +2118,6 @@ button {
   white-space: nowrap;
   z-index: 143;
 }
-
 .button-5e {
   display: flex;
   align-items: center;
@@ -2225,7 +2133,6 @@ button {
   border-radius: 5px;
   box-sizing: content-box;
 }
-
 .button-google-maps {
   flex-shrink: 0;
   flex-basis: auto;
@@ -2240,7 +2147,6 @@ button {
   white-space: nowrap;
   z-index: 145;
 }
-
 .column-5f {
   display: flex;
   flex-direction: column;
@@ -2253,7 +2159,6 @@ button {
   z-index: 146;
   overflow: hidden;
 }
-
 .sections {
   flex-shrink: 0;
   flex-basis: auto;
@@ -2268,7 +2173,6 @@ button {
   white-space: nowrap;
   z-index: 147;
 }
-
 .link-list {
   display: flex;
   flex-direction: column;
@@ -2280,7 +2184,6 @@ button {
   width: 62px;
   z-index: 148;
 }
-
 .link-home {
   display: flex;
   align-items: center;
@@ -2299,7 +2202,6 @@ button {
   white-space: nowrap;
   z-index: 149;
 }
-
 .link-about {
   display: flex;
   align-items: center;
@@ -2318,7 +2220,6 @@ button {
   white-space: nowrap;
   z-index: 150;
 }
-
 .link-values {
   display: flex;
   align-items: center;
@@ -2337,7 +2238,6 @@ button {
   white-space: nowrap;
   z-index: 151;
 }
-
 .link-services {
   display: flex;
   align-items: center;
@@ -2356,7 +2256,6 @@ button {
   white-space: nowrap;
   z-index: 152;
 }
-
 .credits {
   display: flex;
   flex-direction: column;
@@ -2369,7 +2268,6 @@ button {
   min-width: 0;
   z-index: 153;
 }
-
 .divider {
   align-self: stretch;
   flex-shrink: 0;
@@ -2378,7 +2276,6 @@ button {
   background: #deb8b4;
   z-index: 154;
 }
-
 .row {
   display: flex;
   align-items: flex-start;
@@ -2389,7 +2286,6 @@ button {
   position: relative;
   z-index: 155;
 }
-
 .copyright {
   flex-shrink: 0;
   flex-basis: auto;
@@ -2404,7 +2300,6 @@ button {
   white-space: nowrap;
   z-index: 156;
 }
-
 .frame-60 {
   display: flex;
   align-items: center;
@@ -2422,857 +2317,14 @@ button {
   border-radius: 600px;
   box-shadow: 0 0 30px 0 rgba(79, 9, 0, 0.2);
 }
-
 .arrow-up {
   flex-shrink: 0;
   position: relative;
   width: 24px;
   height: 24px;
-  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/KKhisXr4nT.png) no-repeat center;
+  background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-03-20/KKhisXr4nT.png)
+    no-repeat center;
   background-size: cover;
   z-index: 158;
   overflow: hidden;
-}
-
-/* ============================================================
-   SCROLL-TO-TOP BUTTON — fix hardcoded left:1316px
-   ============================================================ */
-.frame-60 {
-  position: fixed !important;
-  top: auto !important;
-  left: auto !important;
-  bottom: 32px;
-  right: 32px;
-  z-index: 9999;
-}
-
-/* ============================================================
-   HAMBURGER BUTTON
-   ============================================================ */
-.hamburger {
-  display: none;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  padding: 8px;
-  z-index: 1100;
-  flex-shrink: 0;
-}
-
-.hamburger span {
-  display: block;
-  width: 26px;
-  height: 2px;
-  background: #dd5746;
-  border-radius: 2px;
-  transition: transform 0.3s ease, opacity 0.3s ease;
-}
-
-.hamburger.active span:nth-child(1) {
-  transform: translateY(7px) rotate(45deg);
-}
-
-.hamburger.active span:nth-child(2) {
-  opacity: 0;
-}
-
-.hamburger.active span:nth-child(3) {
-  transform: translateY(-7px) rotate(-45deg);
-}
-
-/* ============================================================
-   MOBILE MENU OVERLAY
-   ============================================================ */
-.mobile-menu {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(251, 236, 220, 0.97);
-  backdrop-filter: blur(10px);
-  z-index: 1050;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 40px;
-}
-
-.mobile-menu.open {
-  display: flex;
-}
-
-.mobile-menu-close {
-  position: absolute;
-  top: 20px;
-  right: 24px;
-  background: transparent;
-  border: none;
-  font-size: 28px;
-  color: #dd5746;
-  cursor: pointer;
-}
-
-.mobile-nav {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 28px;
-}
-
-.mobile-link {
-  color: #dd5746;
-  font-family: Lato, var(--default-font-family);
-  font-size: 24px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  cursor: pointer;
-}
-
-.mobile-btn {
-  cursor: pointer;
-}
-
-/* ============================================================
-   TABLET — max-width: 1024px
-   ============================================================ */
-@media (max-width: 1024px) {
-
-  /* Navbar */
-  .nav-bar {
-    padding: 0 32px;
-  }
-
-  .column {
-    width: auto;
-  }
-
-  /* Hero */
-  .content-5 {
-    flex-direction: column;
-    gap: 32px;
-    padding: 48px 32px;
-  }
-
-  .column-6,
-  .hero-headline {
-    width: 100%;
-  }
-
-  .lorem-ipsum {
-    width: 100%;
-    height: auto;
-  }
-
-  /* About section */
-  .section {
-    padding: 80px 32px 100px 32px;
-  }
-
-  .container-a {
-    flex-direction: column;
-    gap: 48px;
-  }
-
-  .list {
-    flex-direction: column;
-    gap: 24px;
-  }
-
-  .text-e,
-  .text-11,
-  .text-14 {
-    width: 100%;
-    height: auto;
-  }
-
-  /* Quote section */
-  .heading-15 {
-    width: 100%;
-    height: auto;
-    font-size: 26px;
-    line-height: 1.4;
-  }
-
-  .texto {
-    height: auto;
-    padding: 80px 32px;
-  }
-
-  /* Images section */
-  .imagenes {
-    height: auto;
-    padding: 60px 32px;
-  }
-
-  .frame-16 {
-    width: 100%;
-    height: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-  }
-
-  .flex-column-b,
-  .flex-column-ddc {
-    position: relative;
-    width: 100%;
-    height: auto;
-    top: auto;
-    left: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-
-  .placeholder-image-17,
-  .image,
-  .image-18 {
-    width: 100%;
-    height: 280px;
-    margin: 0;
-  }
-
-  .laundry,
-  .laundry-detergent,
-  .laundry-machine {
-    margin: 0 auto;
-  }
-
-  /* Valores */
-  .valores {
-    padding: 80px 32px 100px 32px;
-  }
-
-  .container-19 {
-    flex-direction: column;
-  }
-
-  .frame-1e {
-    flex-wrap: wrap;
-    gap: 24px;
-  }
-
-  .list-item-1f,
-  .list-item-21,
-  .list-item-25,
-  .list-item-29 {
-    width: calc(50% - 12px);
-    height: auto;
-    padding: 48px 32px 32px;
-  }
-
-  .heading-1c {
-    width: 100%;
-    white-space: normal;
-    height: auto;
-  }
-
-  .span-text,
-  .span-text-24,
-  .span-text-28,
-  .span-text-2c {
-    width: 100%;
-    height: auto;
-  }
-
-  /* Services */
-  .services {
-    width: 100%;
-    padding: 60px 32px 100px;
-  }
-
-  .heading-31 {
-    width: 100%;
-    height: auto;
-  }
-
-  /* Footer */
-  .footer {
-    width: 100%;
-    padding: 60px 32px 40px;
-  }
-
-  .content-5c {
-    width: auto;
-    flex: 1;
-  }
-
-  /* Letras scroll text — reduce font */
-  .lavanderia,
-  .lavanderia-44,
-  .lavanderia-4e {
-    height: 90px;
-  }
-
-  .linked-agencia-digital,
-  .linked-agencia-digital-3c,
-  .linked-agencia-digital-3d,
-  .linked-agencia-digital-3e,
-  .linked-agencia-digital-3f,
-  .linked-agencia-digital-40,
-  .linked-agencia-digital-41,
-  .linked-agencia-digital-42,
-  .linked-agencia-digital-45,
-  .linked-agencia-digital-46,
-  .linked-agencia-digital-47,
-  .linked-agencia-digital-48,
-  .linked-agencia-digital-49,
-  .linked-agencia-digital-4a,
-  .linked-agencia-digital-4b,
-  .linked-agencia-digital-4c,
-  .linked-agencia-digital-4f,
-  .linked-agencia-digital-50,
-  .linked-agencia-digital-51,
-  .linked-agencia-digital-52,
-  .linked-agencia-digital-53,
-  .linked-agencia-digital-54,
-  .linked-agencia-digital-55,
-  .linked-agencia-digital-56 {
-    font-size: 72px;
-    line-height: 90px;
-  }
-}
-
-/* ============================================================
-   SMALL TABLET / LARGE MOBILE — max-width: 768px
-   ============================================================ */
-@media (max-width: 768px) {
-
-  /* Navbar — show hamburger, hide desktop nav */
-  .column,
-  .actions {
-    display: none;
-  }
-
-  .hamburger {
-    display: flex;
-  }
-
-  .nav-bar {
-    padding: 0 20px;
-  }
-
-  /* Hero */
-  .header {
-    padding: 20px 20px 0;
-  }
-
-  .placeholder-image {
-    height: 220px;
-  }
-
-  .content-5 {
-    padding: 40px 20px;
-    gap: 24px;
-  }
-
-  .hero-headline {
-    font-size: 28px;
-    line-height: 1.25;
-    height: auto;
-    width: 100%;
-  }
-
-  .lorem-ipsum {
-    font-size: 16px;
-    line-height: 1.6;
-    height: auto;
-  }
-
-  /* About */
-  .section {
-    padding: 60px 20px 80px;
-    gap: 48px;
-  }
-
-  .heading {
-    font-size: 24px;
-    white-space: normal;
-    height: auto;
-  }
-
-  .text {
-    width: 100%;
-    height: auto;
-  }
-
-  .list {
-    flex-direction: column;
-    gap: 16px;
-  }
-
-  .list-item,
-  .list-item-f,
-  .list-item-12 {
-    padding: 32px 24px;
-    gap: 24px;
-  }
-
-  .number,
-  .number-10,
-  .number-13 {
-    font-size: 36px;
-    height: auto;
-  }
-
-  /* Quote */
-  .heading-15 {
-    font-size: 22px;
-    line-height: 1.4;
-  }
-
-  .texto {
-    padding: 60px 20px;
-  }
-
-  /* Images */
-  .imagenes {
-    padding: 40px 20px;
-  }
-
-  .placeholder-image-17,
-  .image,
-  .image-18 {
-    height: 200px;
-  }
-
-  /* Valores */
-  .valores {
-    padding: 60px 20px 80px;
-  }
-
-  .frame-1e {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .list-item-1f,
-  .list-item-21,
-  .list-item-25,
-  .list-item-29 {
-    width: 100%;
-    padding: 40px 24px 32px;
-  }
-
-  .frame-20,
-  .frame-22,
-  .frame-26,
-  .frame-2a {
-    height: auto;
-  }
-
-  .span-number,
-  .span-number-23,
-  .span-number-27,
-  .span-number-2b {
-    font-size: 24px;
-    height: auto;
-  }
-
-  .heading-1c {
-    font-size: 24px;
-    line-height: 1.3;
-  }
-
-  /* Services */
-  .services {
-    padding: 60px 20px 80px;
-  }
-
-  .list-32 {
-    flex-direction: column;
-    overflow: visible;
-    gap: 20px;
-  }
-
-  .heading-30 {
-    font-size: 24px;
-    height: auto;
-    width: auto;
-    white-space: normal;
-  }
-
-  /* Footer */
-  .footer {
-    padding: 48px 20px 32px;
-    gap: 32px;
-  }
-
-  .content-58 {
-    flex-direction: column;
-    gap: 32px;
-  }
-
-  .column-59 {
-    width: 100%;
-  }
-
-  .content-5c {
-    width: 100%;
-    align-items: flex-start;
-  }
-
-  .frame-5d {
-    width: 100%;
-    align-items: flex-start;
-  }
-
-  .column-5f {
-    width: 100%;
-    align-items: flex-start;
-  }
-
-  .link-list {
-    align-items: flex-start;
-    width: auto;
-  }
-
-  /* Letras */
-  .lavanderia,
-  .lavanderia-44,
-  .lavanderia-4e {
-    height: 60px;
-  }
-
-  .linked-agencia-digital,
-  .linked-agencia-digital-3c,
-  .linked-agencia-digital-3d,
-  .linked-agencia-digital-3e,
-  .linked-agencia-digital-3f,
-  .linked-agencia-digital-40,
-  .linked-agencia-digital-41,
-  .linked-agencia-digital-42,
-  .linked-agencia-digital-45,
-  .linked-agencia-digital-46,
-  .linked-agencia-digital-47,
-  .linked-agencia-digital-48,
-  .linked-agencia-digital-49,
-  .linked-agencia-digital-4a,
-  .linked-agencia-digital-4b,
-  .linked-agencia-digital-4c,
-  .linked-agencia-digital-4f,
-  .linked-agencia-digital-50,
-  .linked-agencia-digital-51,
-  .linked-agencia-digital-52,
-  .linked-agencia-digital-53,
-  .linked-agencia-digital-54,
-  .linked-agencia-digital-55,
-  .linked-agencia-digital-56 {
-    font-size: 48px;
-    line-height: 60px;
-  }
-}
-
-/* ============================================================
-   MOBILE — max-width: 480px
-   ============================================================ */
-@media (max-width: 480px) {
-  .hero-headline {
-    font-size: 22px;
-  }
-
-  .lorem-ipsum {
-    font-size: 15px;
-  }
-
-  .placeholder-image {
-    height: 180px;
-  }
-
-  .placeholder-image-17,
-  .image,
-  .image-18 {
-    height: 160px;
-  }
-
-  .number,
-  .number-10,
-  .number-13 {
-    font-size: 30px;
-  }
-
-  .heading-15 {
-    font-size: 18px;
-  }
-
-  .span-number,
-  .span-number-23,
-  .span-number-27,
-  .span-number-2b {
-    font-size: 20px;
-  }
-
-  .heading-1c,
-  .heading-30 {
-    font-size: 20px;
-  }
-
-  .heading {
-    font-size: 20px;
-  }
-
-  .frame-60 {
-    bottom: 20px;
-    right: 20px;
-    width: 48px;
-    height: 48px;
-  }
-
-  .lavanderia,
-  .lavanderia-44,
-  .lavanderia-4e {
-    height: 48px;
-  }
-
-  .linked-agencia-digital,
-  .linked-agencia-digital-3c,
-  .linked-agencia-digital-3d,
-  .linked-agencia-digital-3e,
-  .linked-agencia-digital-3f,
-  .linked-agencia-digital-40,
-  .linked-agencia-digital-41,
-  .linked-agencia-digital-42,
-  .linked-agencia-digital-45,
-  .linked-agencia-digital-46,
-  .linked-agencia-digital-47,
-  .linked-agencia-digital-48,
-  .linked-agencia-digital-49,
-  .linked-agencia-digital-4a,
-  .linked-agencia-digital-4b,
-  .linked-agencia-digital-4c,
-  .linked-agencia-digital-4f,
-  .linked-agencia-digital-50,
-  .linked-agencia-digital-51,
-  .linked-agencia-digital-52,
-  .linked-agencia-digital-53,
-  .linked-agencia-digital-54,
-  .linked-agencia-digital-55,
-  .linked-agencia-digital-56 {
-    font-size: 36px;
-    line-height: 48px;
-  }
-
-  .copyright {
-    font-size: 12px;
-    white-space: normal;
-    height: auto;
-  }
-}
-
-/* ============================================================
-   MARQUEE — Infinite scrolling text
-   Technique: duplicate content (A + B). Animate translateX from
-   0% → -50%. When -50% is reached the second copy occupies the
-   exact same screen position as the first did at 0%, so the loop
-   is invisible. No JS required.
-   ============================================================ */
-
-/* --- Keyframes ------------------------------------------------ */
-
-/* Left-to-right scroll (content moves left) */
-@keyframes marquee-left {
-  0% {
-    transform: translateX(0);
-  }
-
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-/* Right-to-left scroll (content moves right) */
-@keyframes marquee-right {
-  0% {
-    transform: translateX(-50%);
-  }
-
-  100% {
-    transform: translateX(0);
-  }
-}
-
-/* --- Outer row wrapper ---------------------------------------- */
-.marquee-row {
-  /* Clip overflow so text disappears off-screen cleanly */
-  overflow: hidden;
-  width: 100%;
-  padding: 32px 0;
-  /* Pause on hover for better UX */
-  cursor: default;
-}
-
-.marquee-row:hover .marquee-track {
-  animation-play-state: paused;
-}
-
-/* Background colour variants */
-.marquee-row--pink {
-  background: #fcd8da;
-}
-
-.marquee-row--orange {
-  background: #ffe0c0;
-}
-
-.marquee-row--grey {
-  background: #e4e7ec;
-}
-
-/* --- Inner track ---------------------------------------------- */
-.marquee-track {
-  /* Must be flex so both content spans sit side-by-side */
-  display: flex;
-  /* width:max-content makes the track as wide as needed (no wrapping) */
-  width: max-content;
-  white-space: nowrap;
-
-  /* Default: scroll LEFT
-     --marquee-speed can be overridden inline on the element         */
-  animation: marquee-left var(--marquee-speed, 30s) linear infinite;
-
-  /* GPU compositing for silky smooth animation */
-  will-change: transform;
-}
-
-/* Reverse variant — scrolls RIGHT */
-.marquee-track--reverse {
-  animation-name: marquee-right;
-  /* Slightly different speed for visual depth */
-  --marquee-speed: 28s;
-}
-
-/* --- Individual text spans ------------------------------------ */
-.marquee-content {
-  /* Inline-flex keeps items on one line without wrapping */
-  display: inline-flex;
-  align-items: center;
-  padding-right: 0;
-  /* spacing already included via &nbsp; in HTML */
-
-  /* Typography — matching the original design */
-  color: #dd5746;
-  font-family: Inter, var(--default-font-family);
-  font-size: clamp(36px, 7vw, 120px);
-  /* scales with viewport */
-  font-weight: 800;
-  line-height: 1.2;
-  text-transform: uppercase;
-  letter-spacing: 6px;
-  user-select: none;
-  /* prevent accidental text selection while scrolling */
-}
-
-/* --- Responsive speed / size tweaks --------------------------- */
-@media (max-width: 768px) {
-  .marquee-row {
-    padding: 20px 0;
-  }
-
-  .marquee-track {
-    --marquee-speed: 20s;
-    /* faster on mobile (less visible area) */
-  }
-
-  .marquee-track--reverse {
-    --marquee-speed: 18s;
-  }
-}
-
-@media (max-width: 480px) {
-  .marquee-row {
-    padding: 14px 0;
-  }
-
-  .marquee-track {
-    --marquee-speed: 14s;
-  }
-
-  .marquee-track--reverse {
-    --marquee-speed: 12s;
-  }
-}
-
-/* --- Accessibility: respect reduced-motion preference --------- */
-@media (prefers-reduced-motion: reduce) {
-  .marquee-track {
-    animation-play-state: paused;
-  }
-}
-
-/* ============================================================
-   SCROLL REVEAL — .frame-1e value cards
-   Cards animate in via @keyframes when .card-revealed is added
-   by JS. If JS is absent the cards are always visible (no
-   opacity:0 on the base state — no broken layout).
-   ============================================================ */
-
-/* -- Keyframe: slide up + fade in -- */
-@keyframes card-reveal {
-  from {
-    opacity: 0;
-    transform: translateY(48px) scale(0.96);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-/* -- Revealed state (class toggled by JS) -- */
-.frame-1e .list-item-1f.card-revealed,
-.frame-1e .list-item-21.card-revealed,
-.frame-1e .list-item-25.card-revealed,
-.frame-1e .list-item-29.card-revealed {
-  animation: card-reveal 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-/* -- Staggered delay per card (cascade wave) -- */
-.frame-1e .list-item-1f.card-revealed {
-  animation-delay: 0ms;
-}
-
-.frame-1e .list-item-21.card-revealed {
-  animation-delay: 120ms;
-}
-
-.frame-1e .list-item-25.card-revealed {
-  animation-delay: 240ms;
-}
-
-.frame-1e .list-item-29.card-revealed {
-  animation-delay: 360ms;
-}
-
-/* -- Hover lift (works always, no JS needed) -- */
-.frame-1e .list-item-1f,
-.frame-1e .list-item-21,
-.frame-1e .list-item-25,
-.frame-1e .list-item-29 {
-  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 0.3s ease;
-  cursor: default;
-}
-
-.frame-1e .list-item-1f:hover,
-.frame-1e .list-item-21:hover,
-.frame-1e .list-item-25:hover,
-.frame-1e .list-item-29:hover {
-  transform: translateY(-8px) scale(1.02);
-  box-shadow: 0 20px 48px rgba(221, 87, 70, 0.15);
-}
-
-/* -- Respect reduced-motion -- */
-@media (prefers-reduced-motion: reduce) {
-
-  .frame-1e .list-item-1f.card-revealed,
-  .frame-1e .list-item-21.card-revealed,
-  .frame-1e .list-item-25.card-revealed,
-  .frame-1e .list-item-29.card-revealed {
-    animation: none;
-  }
 }
