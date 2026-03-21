@@ -2328,3 +2328,963 @@ button {
   z-index: 158;
   overflow: hidden;
 }
+
+/* ============================================================
+   INFINITE TEXT SCROLL — .letras section
+   • Row 1 (.lavanderia)    → scrolls LEFT
+   • Row 2 (.lavanderia-44) → scrolls RIGHT (reverse)
+   • Row 3 (.lavanderia-4e) → scrolls LEFT
+   The inner track is twice the visible width; animating from
+   0 → -50% creates a seamless, gap-free infinite loop because
+   the HTML already contains 8 identical repetitions:
+   the first 4 fill the viewport, the next 4 are the clone set.
+   Uses GPU-accelerated transform — no JS required.
+   ============================================================ */
+
+/* --- Keyframe definitions --- */
+
+/* Scroll toward the left (natural reading flow) */
+@keyframes marquee-left {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Scroll toward the right (reverse / mirrored row) */
+@keyframes marquee-right {
+  0%   { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+/* --- Row containers: clip overflow & fix height --- */
+.frame-3b,
+.frame-43,
+.frame-4d {
+  overflow: hidden;             /* hide the off-screen portion of the track */
+}
+
+/*
+ * Inner track — reset the generated fixed-width layout to a
+ * natural flex row so all spans render side-by-side.
+ * `width: max-content` lets the content dictate its own size.
+ */
+.lavanderia,
+.lavanderia-44,
+.lavanderia-4e {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: max-content;
+  height: 145px;
+  position: relative;           /* override the absolute-positioned original */
+  will-change: transform;       /* hint browser to promote to compositor layer */
+}
+
+/* Row 1 — LEFT scroll, ~20 s loop */
+.lavanderia {
+  animation: marquee-left 20s linear infinite;
+}
+
+/* Row 2 — RIGHT scroll, ~25 s (slightly different speed for visual variety) */
+.lavanderia-44 {
+  animation: marquee-right 25s linear infinite;
+}
+
+/* Row 3 — LEFT scroll, ~22 s */
+.lavanderia-4e {
+  animation: marquee-left 22s linear infinite;
+}
+
+/* Pause all rows when user hovers over the section (accessibility / UX) */
+.letras:hover .lavanderia,
+.letras:hover .lavanderia-44,
+.letras:hover .lavanderia-4e {
+  animation-play-state: paused;
+}
+
+/*
+ * Reset individual spans — they were absolutely-positioned with
+ * hard-coded `left` values in the original CSS.  Override every
+ * span in all three rows to static, inline-flex so they sit
+ * naturally inside the animated flex track above.
+ */
+.linked-agencia-digital,
+.linked-agencia-digital-3c,
+.linked-agencia-digital-3d,
+.linked-agencia-digital-3e,
+.linked-agencia-digital-3f,
+.linked-agencia-digital-40,
+.linked-agencia-digital-41,
+.linked-agencia-digital-42,
+.linked-agencia-digital-45,
+.linked-agencia-digital-46,
+.linked-agencia-digital-47,
+.linked-agencia-digital-48,
+.linked-agencia-digital-49,
+.linked-agencia-digital-4a,
+.linked-agencia-digital-4b,
+.linked-agencia-digital-4c,
+.linked-agencia-digital-4f,
+.linked-agencia-digital-50,
+.linked-agencia-digital-51,
+.linked-agencia-digital-52,
+.linked-agencia-digital-53,
+.linked-agencia-digital-54,
+.linked-agencia-digital-55,
+.linked-agencia-digital-56 {
+  /* Remove the absolute positioning from the original rules */
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  /* Preserve the visual style exactly as designed */
+  height: 145px;
+  color: #dd5746;
+  font-family: Inter, var(--default-font-family);
+  font-size: 120px;
+  font-weight: 800;
+  line-height: 145px;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 6px;
+  /* No top / left needed — flow is handled by the flex parent */
+}
+
+/* --- Responsive speed adjustments ---
+   On smaller screens the text block is shorter, so we slow down
+   the animation to keep the scrolling feel natural.             */
+@media (max-width: 1024px) {
+  .lavanderia    { animation-duration: 15s; }
+  .lavanderia-44 { animation-duration: 18s; }
+  .lavanderia-4e { animation-duration: 16s; }
+}
+
+@media (max-width: 768px) {
+  .lavanderia,
+  .lavanderia-44,
+  .lavanderia-4e {
+    height: 80px;
+  }
+
+  .linked-agencia-digital,
+  .linked-agencia-digital-3c,
+  .linked-agencia-digital-3d,
+  .linked-agencia-digital-3e,
+  .linked-agencia-digital-3f,
+  .linked-agencia-digital-40,
+  .linked-agencia-digital-41,
+  .linked-agencia-digital-42,
+  .linked-agencia-digital-45,
+  .linked-agencia-digital-46,
+  .linked-agencia-digital-47,
+  .linked-agencia-digital-48,
+  .linked-agencia-digital-49,
+  .linked-agencia-digital-4a,
+  .linked-agencia-digital-4b,
+  .linked-agencia-digital-4c,
+  .linked-agencia-digital-4f,
+  .linked-agencia-digital-50,
+  .linked-agencia-digital-51,
+  .linked-agencia-digital-52,
+  .linked-agencia-digital-53,
+  .linked-agencia-digital-54,
+  .linked-agencia-digital-55,
+  .linked-agencia-digital-56 {
+    font-size: 60px;
+    height: 80px;
+    line-height: 80px;
+    letter-spacing: 3px;
+  }
+
+  .lavanderia    { animation-duration: 12s; }
+  .lavanderia-44 { animation-duration: 14s; }
+  .lavanderia-4e { animation-duration: 13s; }
+}
+
+/* Respect user preference to reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  .lavanderia,
+  .lavanderia-44,
+  .lavanderia-4e {
+    animation: none;
+  }
+}
+
+
+/* ================================================================
+   RESPONSIVE OVERRIDES — MARVI Landing Page
+   Breakpoints:
+     • ≤ 1199px  — Small desktop / landscape tablet
+     • ≤  768px  — Portrait tablet / large phone
+     • ≤  480px  — Mobile phone
+   All overrides are additive — nothing from the original CSS
+   is deleted, only overridden here for smaller viewports.
+   The desktop experience (≥ 1200px) is unchanged.
+   ================================================================ */
+
+/* ----------------------------------------------------------------
+   GLOBAL FLUID FOUNDATION
+   Applied at all sizes to make the fixed-1440px layout fluid.
+   ---------------------------------------------------------------- */
+
+/* Prevent horizontal scroll on the page at all sizes */
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* ----------------------------------------------------------------
+   FLUID FOUNDATION — screens narrower than the design canvas
+   Wrap everything in a max-width query so we don't change the
+   true 1440px+ widescreen layout, only narrower viewports.
+   ---------------------------------------------------------------- */
+@media (max-width: 1439px) {
+  /* Main container becomes fluid */
+  .main-container {
+    width: 100% !important;
+    max-width: 1440px;
+  }
+
+  /* All fixed-width full-bleed sections become fluid */
+  .section,
+  .valores,
+  .services {
+    width: 100% !important;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Hero text columns: remove fixed px widths */
+  .column-6,
+  .hero-headline {
+    width: auto;
+    max-width: 100%;
+  }
+
+  .lorem-ipsum {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Sobre nosotros — text block */
+  .text {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Values heading */
+  .heading-1c {
+    width: auto;
+    max-width: 100%;
+  }
+
+  /* Stats card text blocks */
+  .text-e,
+  .text-11,
+  .text-14 {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* --- Footer: fluid width, remove overflow clipping --- */
+  .footer {
+    width: 100% !important;
+    max-width: 100%;
+    overflow: visible;
+    box-sizing: border-box;
+  }
+
+  /* Middle address column had a massive fixed 993px width */
+  .content-5c {
+    width: auto !important;
+    max-width: 100%;
+    flex-grow: 1;
+  }
+
+  /* Narrow fixed-width columns */
+  .column-59,
+  .column-5f {
+    width: auto !important;
+    overflow: visible;
+  }
+
+  .content-5b {
+    width: auto !important;
+    max-width: 100%;
+  }
+
+  /* Allow long text (email, address) to wrap instead of overflow */
+  .contact-info,
+  .contact-email,
+  .address,
+  .button-google-maps {
+    white-space: normal;
+    height: auto;
+    word-break: break-all;
+  }
+}
+
+/* All images become fluid (applies at all sizes) */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* ----------------------------------------------------------------
+   HAMBURGER NAVIGATION TOGGLE (CSS-only)
+   Uses a hidden checkbox + sibling selectors.
+   Hidden on desktop via display:none on the label.
+   ---------------------------------------------------------------- */
+
+/* Always hide the raw checkbox */
+.nav-toggle-input {
+  display: none;
+}
+
+/* Hide the hamburger label on desktop */
+.nav-toggle-label {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 28px;
+  height: 20px;
+  cursor: pointer;
+  z-index: 200;
+  flex-shrink: 0;
+  order: 3; /* push far right inside flex container */
+}
+
+.nav-toggle-label span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: #dd5746;
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+/* Animate burger → X when checked */
+.nav-toggle-input:checked ~ .nav-toggle-label span:nth-child(1) {
+  transform: translateY(8.5px) rotate(45deg);
+}
+.nav-toggle-input:checked ~ .nav-toggle-label span:nth-child(2) {
+  opacity: 0;
+}
+.nav-toggle-input:checked ~ .nav-toggle-label span:nth-child(3) {
+  transform: translateY(-8.5px) rotate(-45deg);
+}
+
+
+/* ================================================================
+   BREAKPOINT 1 — Small desktop / landscape tablet  (≤ 1199px)
+   ================================================================ */
+@media (max-width: 1199px) {
+
+  /* --- Nav bar --- */
+  .nav-bar {
+    padding: 0 24px;
+  }
+
+  .column {
+    width: auto;      /* no longer a fixed 416px */
+    gap: 0;
+  }
+
+  /* Individual nav link frames: reduce horizontal padding */
+  .frame,
+  .frame-1,
+  .frame-2,
+  .frame-3 {
+    width: auto;
+    padding: 0 10px;
+  }
+
+  /* Nav link labels: remove fixed widths */
+  .link-one,
+  .link-three,
+  .link-two,
+  .link-two-4 {
+    width: auto;
+    font-size: 14px;
+  }
+
+  /* --- Hero section --- */
+  .content-5 {
+    gap: 40px;
+    padding: 60px 24px;
+  }
+
+  .column-6,
+  .hero-headline {
+    width: auto;
+    max-width: 50%;
+  }
+
+  .lorem-ipsum {
+    width: auto;
+    height: auto;
+  }
+
+  /* --- Sobre nosotros (.section) --- */
+  .section {
+    padding: 80px 32px 100px;
+  }
+
+  .text {
+    width: auto;
+    height: auto;
+  }
+
+  /* --- Stats cards --- */
+  .list {
+    gap: 32px;
+  }
+
+  .text-e,
+  .text-11,
+  .text-14 {
+    width: auto;
+    height: auto;
+  }
+
+  /* --- Valores seccion --- */
+  .valores {
+    padding: 80px 32px 100px;
+  }
+
+  .heading-1c {
+    width: auto;
+  }
+
+  /* --- Services section --- */
+  .services {
+    padding: 80px 32px 120px;
+  }
+
+  /* --- Footer --- */
+  .footer {
+    padding: 60px 32px 40px;
+  }
+
+  /* --- Back-to-top button --- */
+  .frame-60 {
+    left: auto;
+    right: 24px;
+  }
+}
+
+
+/* ================================================================
+   BREAKPOINT 2 — Portrait tablet / large phone  (≤ 768px)
+   ================================================================ */
+@media (max-width: 768px) {
+
+  /* Allow main-container to show the expanded hamburger dropdown */
+  .main-container {
+    overflow: visible;
+  }
+
+  /* --- Hamburger: show label, hide link column & action button --- */
+  .nav-toggle-label {
+    display: flex;
+  }
+
+  /* The nav .container switches to a wrapping flex layout */
+  .container {
+    flex-wrap: wrap;
+    position: relative;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+    padding: 0;
+  }
+
+  /* Logo stays left */
+  .content {
+    flex-grow: 1;
+    flex-basis: auto;
+    order: 1;
+  }
+
+  /* Hamburger label goes to far right */
+  .nav-toggle-label {
+    order: 2;
+  }
+
+  /* Hide nav links & CTA button by default on mobile */
+  .column,
+  .actions {
+    display: none;
+    width: 100%;
+    order: 3;
+  }
+
+  /* Reveal links when checkbox is checked */
+  .nav-toggle-input:checked ~ .column,
+  .nav-toggle-input:checked ~ .actions {
+    display: flex;
+  }
+
+  /* Stack nav links vertically */
+  .column {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 8px 0;
+    overflow: visible;
+    background: rgba(251, 236, 220, 0.97);
+    border-top: 1px solid #ddb8b3;
+  }
+
+  .frame,
+  .frame-1,
+  .frame-2,
+  .frame-3 {
+    width: 100%;
+    justify-content: flex-start;
+    padding: 12px 16px;
+    height: auto;
+  }
+
+  /* Let nav-bar grow to fit the open menu */
+  .nav-bar {
+    height: auto;
+    min-height: 72px;
+    align-items: stretch;
+    padding: 0 16px;
+    overflow: visible; /* allow dropdown to show */
+  }
+
+  /* CTA button full-width on mobile menu */
+  .actions {
+    justify-content: center;
+    padding: 12px 0 8px;
+    background: rgba(251, 236, 220, 0.97);
+    border-bottom: 1px solid #ddb8b3;
+  }
+
+  .button {
+    width: auto;
+    min-width: 140px;
+  }
+
+  /* --- Hero section: stack vertically --- */
+  .header {
+    padding: 20px 16px 0;
+  }
+
+  .placeholder-image {
+    height: 260px;
+    border-radius: 8px;
+  }
+
+  .content-5 {
+    flex-direction: column;
+    gap: 24px;
+    padding: 40px 16px;
+  }
+
+  .column-6,
+  .hero-headline {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .lorem-ipsum {
+    width: 100%;
+    height: auto;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .actions-8 {
+    width: auto;
+  }
+
+  .button-9 {
+    width: auto;
+  }
+
+  /* --- Sobre nosotros (.section) --- */
+  .section {
+    padding: 60px 16px 80px;
+    gap: 48px;
+  }
+
+  .container-a {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .frame-d {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .heading {
+    height: auto;
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .text {
+    width: 100%;
+    height: auto;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* Stats cards: wrap into 2 columns */
+  .list {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .list-item,
+  .list-item-f,
+  .list-item-12 {
+    min-width: calc(50% - 10px);
+    flex-grow: 1;
+    gap: 24px;
+    padding: 32px 24px;
+  }
+
+  .text-e,
+  .text-11,
+  .text-14 {
+    width: 100%;
+    height: auto;
+  }
+
+  /* --- Quote section (.texto) --- */
+  .texto {
+    height: auto;
+    padding: 80px 24px;
+  }
+
+  .heading-15 {
+    width: 100%;
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  /* --- Image gallery (.imagenes) ---
+       The original layout uses absolute positioning within a
+       3928×2505px frame. On mobile we switch to a simple
+       responsive grid of the three actual photos.              */
+  .imagenes {
+    height: auto;
+    padding: 60px 16px;
+    overflow: hidden;
+  }
+
+  /* Reset the oversized inner frame */
+  .frame-16 {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 16px;
+  }
+
+  /* Each column wrapper (flex-column-b / flex-column-ddc)
+     becomes a normal flow element sharing the grid        */
+  .flex-column-b,
+  .flex-column-ddc {
+    position: static;
+    width: 100%;
+    height: auto;
+    display: contents; /* let children participate in grid */
+  }
+
+  /* Main images become fluid */
+  .placeholder-image-17,
+  .image,
+  .image-18 {
+    position: static;
+    width: 100%;
+    height: 220px;
+    margin: 0;
+    border-radius: 8px;
+  }
+
+  /* Span large photos across both columns */
+  .placeholder-image-17 { grid-column: 1 / -1; height: 260px; }
+  .image-18              { grid-column: 1 / -1; height: 240px; }
+
+  /* Hide decorative floating icons on mobile */
+  .laundry,
+  .laundry-detergent,
+  .laundry-machine {
+    display: none;
+  }
+
+  /* --- Valores section --- */
+  .valores {
+    padding: 60px 16px 80px;
+  }
+
+  .heading-1c {
+    width: 100%;
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  /* Value cards: 2-column grid */
+  .frame-1e {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .list-item-1f,
+  .list-item-21,
+  .list-item-25,
+  .list-item-29 {
+    width: calc(50% - 10px);
+    min-width: 240px;
+    flex-grow: 1;
+    height: auto;
+    padding: 48px 24px 24px;
+  }
+
+  .frame-20,
+  .frame-22,
+  .frame-26,
+  .frame-2a {
+    height: auto;
+  }
+
+  .span-number,
+  .span-number-23,
+  .span-number-27,
+  .span-number-2b {
+    font-size: 22px;
+    height: auto;
+    line-height: 1.3;
+    white-space: normal;
+  }
+
+  .span-text,
+  .span-text-24,
+  .span-text-28,
+  .span-text-2c {
+    width: 100%;
+    height: auto;
+  }
+
+  /* --- Services section --- */
+  .services {
+    padding: 60px 16px 80px;
+  }
+
+  .heading-30 {
+    width: auto;
+    font-size: 26px;
+    height: auto;
+  }
+
+  .heading-31 {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Service cards: stack vertically */
+  .list-32 {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .list-item-33,
+  .list-item-36,
+  .list-item-39 {
+    width: 100%;
+  }
+
+  /* --- Footer: full mobile stack --- */
+  .footer {
+    width: 100% !important;
+    padding: 48px 20px 32px;
+    gap: 32px;
+    overflow: visible;
+  }
+
+  /* Stack all three footer columns vertically */
+  .content-58 {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+  }
+
+  .column-59,
+  .content-5c,
+  .column-5f {
+    width: 100% !important;
+    max-width: 100%;
+    overflow: visible;
+    flex-shrink: 1;
+  }
+
+  .content-5b {
+    width: 100% !important;
+  }
+
+  /* Center address block on mobile */
+  .content-5c {
+    align-items: flex-start;
+  }
+
+  .frame-5d {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  /* Sections nav links: align left */
+  .column-5f {
+    align-items: flex-start;
+  }
+
+  .link-list {
+    align-items: flex-start;
+    width: auto;
+  }
+
+  /* Allow text to wrap instead of overflow */
+  .contact-info,
+  .contact-email,
+  .address {
+    white-space: normal;
+    height: auto;
+    word-break: break-all;
+  }
+
+  /* Google Maps button: full width touch target */
+  .button-5e {
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+  }
+
+  /* --- Back-to-top button: fixed bottom-right corner --- */
+  .frame-60 {
+    position: fixed;
+    top: auto;
+    bottom: 24px;
+    right: 16px;
+    left: auto;
+    z-index: 999;
+  }
+}
+
+
+/* ================================================================
+   BREAKPOINT 3 — Mobile phone  (≤ 480px)
+   ================================================================ */
+@media (max-width: 480px) {
+
+  /* --- Nav --- */
+  .nav-bar {
+    padding: 0 12px;
+  }
+
+  .logo-marvi {
+    width: 90px;
+    height: 32px;
+  }
+
+  /* --- Hero --- */
+  .placeholder-image {
+    height: 200px;
+  }
+
+  .column-6,
+  .hero-headline {
+    font-size: 22px;
+    line-height: 1.25;
+  }
+
+  .lorem-ipsum {
+    font-size: 15px;
+  }
+
+  /* --- Sobre nosotros --- */
+  .number,
+  .number-10,
+  .number-13 {
+    font-size: 36px;
+    height: auto;
+  }
+
+  /* Stats: single column */
+  .list-item,
+  .list-item-f,
+  .list-item-12 {
+    min-width: 100%;
+    gap: 16px;
+  }
+
+  /* --- Gallery --- */
+  .frame-16 {
+    grid-template-columns: 1fr;
+  }
+
+  .placeholder-image-17,
+  .image,
+  .image-18 {
+    height: 200px;
+    grid-column: 1;
+  }
+
+  .image-18 { height: 180px; }
+
+  /* --- Valores: single column on small phones --- */
+  .list-item-1f,
+  .list-item-21,
+  .list-item-25,
+  .list-item-29 {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  /* --- Quote section --- */
+  .heading-15 {
+    font-size: 18px;
+  }
+
+  /* --- Footer --- */
+  .logo-marvi-57 {
+    width: 90px;
+    height: 32px;
+  }
+
+  .contacto,
+  .sections {
+    font-size: 18px;
+  }
+
+  .contact-info,
+  .contact-email,
+  .link-home,
+  .link-about,
+  .link-values,
+  .link-services,
+  .copyright {
+    font-size: 13px;
+  }
+
+  /* --- Back-to-top button --- */
+  .frame-60 {
+    width: 48px;
+    height: 48px;
+    bottom: 16px;
+    right: 12px;
+  }
+}
