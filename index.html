@@ -118,6 +118,16 @@
                             <span class="heading-1c">Nuestros Valores:</span>
                         </div>
                         <div class="list-1d">
+                            <div class="frame-1e-controls" aria-label="Controles de navegacion">
+                                <button class="frame-1e-arrow frame-1e-arrow-left" type="button"
+                                    aria-label="Desplazar valores a la izquierda">
+                                    <span>&lt;</span>
+                                </button>
+                                <button class="frame-1e-arrow frame-1e-arrow-right" type="button"
+                                    aria-label="Desplazar valores a la derecha">
+                                    <span>&gt;</span>
+                                </button>
+                            </div>
                             <div class="frame-1e">
                                 <div class="list-item-1f">
                                     <div class="quality"></div>
@@ -270,6 +280,36 @@
             <div class="arrow-up"></div>
         </div>
     </div>
+    <script>
+        (function () {
+            var valuesTrack = document.querySelector('.frame-1e');
+            var prevButton = document.querySelector('.frame-1e-arrow-left');
+            var nextButton = document.querySelector('.frame-1e-arrow-right');
+
+            if (!valuesTrack || !prevButton || !nextButton) {
+                return;
+            }
+
+            var getStep = function () {
+                return Math.max(260, Math.floor(valuesTrack.clientWidth * 0.8));
+            };
+
+            var scrollTrack = function (direction) {
+                valuesTrack.scrollBy({
+                    left: direction * getStep(),
+                    behavior: 'smooth'
+                });
+            };
+
+            prevButton.addEventListener('click', function () {
+                scrollTrack(-1);
+            });
+
+            nextButton.addEventListener('click', function () {
+                scrollTrack(1);
+            });
+        })();
+    </script>
 </body>
 
 </html>
